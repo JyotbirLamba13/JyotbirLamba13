@@ -2,7 +2,7 @@
 
 I bought my first watch at 11, from a mall. Years later I went looking for Indian watch brands and found plenty of great ones, but no single place where they all lived together.
 
-So I built one - [Ghadicode](https://ghadicode.com). *Ghadi* is Hindi for watch, and *code* because I like decoding things. It has 38 Indian brands and 217 watches right now. It's free, and no brand pays to be on it.
+So I built one - [Ghadicode](https://ghadicode.com). *Ghadi* is Hindi for watch, and *code* because I like decoding things. It has <!--brands-->38<!--/brands--> Indian brands and <!--watches-->217<!--/watches--> watches right now. It's free, and no brand pays to be on it.
 
 I've built an AI agent that takes stock of the industry each Sunday, from prices to inventory and then helps blog it all, ensuring our listings are accurate. We're clocking 5k MAU on it as of Jan '27.
 
